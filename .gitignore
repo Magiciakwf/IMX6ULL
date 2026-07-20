@@ -1,0 +1,26 @@
+# Qt / C++ build output
+build/
+build-*/
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+Makefile
+moc_*.cpp
+moc_*.h
+ui_*.h
+qrc_*.cpp
+.qmake.stash
+
+# Qt Creator user settings
+.qtcreator/
+*.pro.user
+*.pro.user.*
+
+# Local/editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo

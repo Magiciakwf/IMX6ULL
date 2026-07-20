@@ -1,0 +1,11 @@
+<RCC>
+    <qresource prefix="/">
+        <file>img/humidity.png</file>
+        <file>img/map.jpg</file>
+        <file>img/monitor.png</file>
+        <file>img/music.png</file>
+        <file>img/settting.png</file>
+        <file>img/temperature.png</file>
+        <file>img/weather.jpg</file>
+    </qresource>
+</RCC>
